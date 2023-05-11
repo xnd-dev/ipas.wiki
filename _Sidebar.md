@@ -4,8 +4,8 @@
 
 * [Google Fonts](https://github.com/xnd-dev/ipas/wiki/Google-Fonts)
 
-* [Phosphor Icons](https://github.com/xnd-dev/ipas/wiki/%C3%8Dcones-do-Study-Coffee) 
+* [Phosphor Icons](https://github.com/xnd-dev/ipas/wiki/Phosphor-Icons) 
 
-* [Radix](https://github.com/xnd-dev/ipas/wiki/Biblioteca-Radix)
+* [Radix](https://github.com/xnd-dev/ipas/wiki/Radix)
 
 * [Redux](https://github.com/xnd-dev/ipas/wiki/Redux)
