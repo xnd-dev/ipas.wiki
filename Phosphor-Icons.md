@@ -1,4 +1,4 @@
-# Aqui estão os ícones listados na ordem que aparecem nos Assets do Figma:
+# Exemplos de ícones que podem ser utilizados no projeto:
 
 1. `<MapPin size={32} weight="fill" />`
 2. `<MapPinLine size={32} />`
