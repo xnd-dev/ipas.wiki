@@ -1,10 +1,7 @@
-# **Stitches**
-## Introdução
-Neste arquivo iremos apresentar a prova de conceito (PoC) do Stitches, o que é, o porque iremos usar ao invés do CSS puro, dentre outros pontos.
-## O que é Stitches?
+# O que é Stitches?
 Stitches é uma biblioteca de CSS-in-Java, que quer dizer basicamente escrever os componentes do Css e propriedades na própria linguagem do Javascript.
 Usamos Stitches para uma maior facilidade e manutenabilidade do código.
-## Principais Funcionalidades do Stitches
+# Principais Funcionalidades do Stitches
 * Variants:
 
 Como mostrado na imagem a seguir, variantes permite variações de medida na mesma propriedade, as quais são reconhecidades pelo próprio javascript na atribuição da propriedade a um componente.
@@ -31,7 +28,7 @@ Com o Utils podemos criar nossas próprias propriedades, combinação de proprie
 
 ![Exemplo de uso de Utils](https://github.com/xnd-dev/ipas/assets/71663097/f161e38d-4668-42d4-8623-2a99f6d1d551)
 
-## Considerações Finais
+# Considerações Finais
 Além de todas essas funcionalidades o Stitches traz a vantagem de variáveis de escopo, o que quer dizer que os valores atribuídos aos componentes naquela parte do projeto, não afetarão todos os componentes do projeto, permitindo estilizar um botão em uma página sem se preocupar em afetar todos os demais botões das outras páginas.
 
 # Como instalar?
