@@ -9,3 +9,5 @@
 * [Radix](https://github.com/xnd-dev/ipas/wiki/Radix)
 
 * [Redux](https://github.com/xnd-dev/ipas/wiki/Redux)
+
+*[Stitches](https://github.com/xnd-dev/ipas/wiki/Stitches)
