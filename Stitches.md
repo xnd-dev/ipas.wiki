@@ -1,4 +1,4 @@
-# **Stitches PoC**
+# **Stitches**
 ## Introdução
 Neste arquivo iremos apresentar a prova de conceito (PoC) do Stitches, o que é, o porque iremos usar ao invés do CSS puro, dentre outros pontos.
 ## O que é Stitches?
