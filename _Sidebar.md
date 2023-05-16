@@ -10,4 +10,4 @@
 
 * [Redux](https://github.com/xnd-dev/ipas/wiki/Redux)
 
-*[Stitches](https://github.com/xnd-dev/ipas/wiki/Stitches)
+* [Stitches](https://github.com/xnd-dev/ipas/wiki/Stitches)
