@@ -6,28 +6,130 @@ Usamos Stitches para uma maior facilidade e manutenabilidade do código.
 
 Como mostrado na imagem a seguir, variantes permite variações de medida na mesma propriedade, as quais são reconhecidades pelo próprio javascript na atribuição da propriedade a um componente.
 
-![Exemplo de uso de Variants](https://www.javascript.christmas/assets/stitches-03.png)
+```javascript
+const Button = styled('button', {
+  // base styles
+
+  variants: {
+    color: {
+      violet: {
+        backgroundColor: 'blueviolet',
+        color: 'white',
+        '&:hover': {
+          backgroundColor: 'darkviolet',
+        },
+      },
+      gray: {
+        backgroundColor: 'gainsboro',
+        '&:hover': {
+          backgroundColor: 'lightgray',
+        },
+      },
+    },
+  },
+});
+
+() => <Button color="violet">Button</Button>;
+```
+No caso ao escrever o "color=" são reconhecidas a violet e a gray com todas as propriedades já designadas.
 
 * Custom Tokens:
 
 Com essa funcionalidade podemos customizar objetos com valores de cores ou outros valores desejados, nos permitindo chamar ao longo do código o objeto correspondente ao valor desejado e não ter que memorizar qual valor está sendo atribuído por todo o projeto.
 
-![Exemplo de uso de Custom Tokens](https://www.javascript.christmas/assets/stitches-02.png)
+```javascript
+const { styled } = createStitches({
+  theme: {
+    colors: {
+      violet800: 'hsl(252 62% 54.9%)',
+    },
+  },
+});
+const Button = styled('button', {
+  backgroundColor: '$violet800',
+});
 
-![Outro uso de Custom Tokens](https://github.com/xnd-dev/ipas/assets/71663097/b823ee70-b386-43b8-aef4-33c6bd76fa34)
+() => <Button>Button</Button>;
+```
 
 * Themes:
 
 Stitches permite uma forma bem fácil de criar temas próprios.
 
-![Exemplo de uso de Themes](https://github.com/xnd-dev/ipas/assets/71663097/e0e4b873-15d0-4d5e-b9f4-a654f4685ddf)
+```javascript
+const { createTheme } = createStitches({...});
+
+const darkTheme = createTheme({
+  colors: {
+    hiContrast: 'hsl(206,2%,93%)',
+    loContrast: 'hsl(206,8%,8%)',
+
+    gray100: 'hsl(206,8%,12%)',
+    gray200: 'hsl(206,7%,14%)',
+    gray300: 'hsl(206,7%,15%)',
+    gray400: 'hsl(206,7%,24%)',
+    gray500: 'hsl(206,7%,30%)',
+    gray600: 'hsl(206,5%,53%)',
+  },
+  space: {},
+  fonts: {},
+});
+```
+
+E o tema pode ser passado para uso no documento pelo export:
+```javascript
+export const darkTheme = createTheme('dark-theme', {...});
+```
 
 * Utils:
 
 Com o Utils podemos criar nossas próprias propriedades, combinação de propriedades...
+```javascript
+export const { styled, css } = createStitches({
+  utils: {
+    // Abbreviated margin properties
+    m: (value) => ({
+      margin: value,
+    }),
+    mt: (value) => ({
+      marginTop: value,
+    }),
+    mr: (value) => ({
+      marginRight: value,
+    }),
+    mb: (value) => ({
+      marginBottom: value,
+    }),
+    ml: (value) => ({
+      marginLeft: value,
+    }),
+    mx: (value) => ({
+      marginLeft: value,
+      marginRight: value,
+    }),
+    my: (value) => ({
+      marginTop: value,
+      marginBottom: value,
+    }),
 
-![Exemplo de uso de Utils](https://github.com/xnd-dev/ipas/assets/71663097/f161e38d-4668-42d4-8623-2a99f6d1d551)
+    // A property for applying width/height together
+    size: (value) => ({
+      width: value,
+      height: value,
+    }),
 
+    // A property to apply linear gradient
+    linearGradient: (value) => ({
+      backgroundImage: `linear-gradient(${value})`,
+    }),
+
+    // An abbreviated property for border-radius
+    br: (value) => ({
+      borderRadius: value,
+    }),
+  },
+});
+```
 # Considerações Finais
 Além de todas essas funcionalidades o Stitches traz a vantagem de variáveis de escopo, o que quer dizer que os valores atribuídos aos componentes naquela parte do projeto, não afetarão todos os componentes do projeto, permitindo estilizar um botão em uma página sem se preocupar em afetar todos os demais botões das outras páginas.
 
