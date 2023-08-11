@@ -1,5 +1,5 @@
 # O que é Stitches?
-Stitches é uma biblioteca de CSS-in-Java, que quer dizer basicamente escrever os componentes do Css e propriedades na própria linguagem do Javascript.
+Stitches é uma biblioteca de CSS-in-JS, que quer dizer basicamente escrever os componentes do Css e propriedades na própria linguagem do Javascript.
 Usamos Stitches para uma maior facilidade e manutenabilidade do código.
 # Principais Funcionalidades do Stitches
 * Variants:
